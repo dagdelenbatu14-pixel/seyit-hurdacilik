@@ -4,24 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bodrum Seyit Hurdacılık | Hurda, Bakır, Kablo Alımı · 7/24 · 0530 563 06 51</title>
-<meta name="description" content="Bodrum'da hurda alımı: bakır, kablo, alüminyum, krom, motor ve yedek parça. Adresinizden alım, oksijen kesim, yıkım ve söküm. 7/24 arayın: 0530 563 06 51.">
-<meta name="theme-color" content="#111613">
+<meta name="description" content="Bodrum'da hurda alım satımı: bakır, kablo, alüminyum, krom, motor ve makine hurdası. Adresinizden alım, oksijen kesim, yıkım ve söküm. 7/24 arayın: 0530 563 06 51.">
+<meta name="theme-color" content="#0f2a19">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Bodrum Seyit Hurdacılık">
 <meta property="og:description" content="Bakır, kablo, alüminyum, krom ve her türlü hurda. Bodrum geneli adresinizden alım. 7/24: 0530 563 06 51">
-<meta property="og:image" content="img/logo.webp">
+<meta property="og:image" content="img/foto/saha.webp">
 <link rel="icon" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="preload" as="font" type="font/woff2" href="fonts/Lexend-700-latin.woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="preload" as="image" href="img/foto/saha.webp">
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "RecyclingCenter",
   "name": "Bodrum Seyit Hurdacılık",
-  "image": "img/logo.webp",
+  "image": "img/foto/saha.webp",
+  "logo": "img/logo-t.webp",
   "telephone": "+905305630651",
   "address": {
     "@type": "PostalAddress",
@@ -31,20 +32,21 @@
     "postalCode": "48400",
     "addressCountry": "TR"
   },
+  "geo": {"@type": "GeoCoordinates", "latitude": 37.0715124, "longitude": 27.3288036},
   "openingHoursSpecification": {
     "@type": "OpeningHoursSpecification",
     "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
     "opens": "00:00",
     "closes": "23:59"
   },
-  "areaServed": ["Bodrum","Turgutreis","Yalıkavak","Gümbet","Konacık","Torba","Ortakent","Bitez","Gündoğan","Mumcular","Gölköy","Gümüşlük"],
+  "areaServed": ["Bodrum","Konacık","Gümbet","Bitez","Ortakent","Turgutreis","Gümüşlük","Yalıkavak","Gündoğan","Gölköy","Türkbükü","Torba","Mumcular","Yaka"],
   "makesOffer": [
     {"@type":"Offer","itemOffered":{"@type":"Service","name":"Hurda alım satım"}},
     {"@type":"Offer","itemOffered":{"@type":"Service","name":"Bakır ve sarı hurda alımı"}},
     {"@type":"Offer","itemOffered":{"@type":"Service","name":"Kablo hurda alımı"}},
     {"@type":"Offer","itemOffered":{"@type":"Service","name":"Alüminyum hurda alımı"}},
-    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Krom hurda alımı"}},
-    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Motor ve yedek parça alımı"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Krom ve paslanmaz hurda alımı"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Motor, makine ve yedek parça alımı"}},
     {"@type":"Offer","itemOffered":{"@type":"Service","name":"Oksijen kesim, yıkım ve söküm"}}
   ]
 }
@@ -53,130 +55,239 @@
 <body>
 <a class="skip" href="#hizmetler">İçeriğe geç</a>
 
-<header class="top">
-  <div class="wrap top-in">
+<div class="topbar">
+  <div class="wrap topbar-in">
+    <span><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 7 gün 24 saat açık</span>
+    <span class="hide-sm"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg> Türkmen Mah. 2906 Sok. No:1, Bodrum</span>
+    <a href="tel:+905305630651" data-ev="tel"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> 0530 563 06 51</a>
+  </div>
+</div>
+
+<header class="head">
+  <div class="wrap head-in">
     <a href="#" class="brand" aria-label="Bodrum Seyit Hurdacılık ana sayfa">
-      <img src="img/logo.webp" alt="" width="56" height="48">
-      <span>Bodrum Seyit<br><b>Hurdacılık</b></span>
+      <img src="img/logo-t.webp" alt="" width="64" height="64">
+      <span><b>Bodrum Seyit</b>Hurdacılık</span>
     </a>
     <nav aria-label="Ana menü">
-      <a href="#hizmetler">Hizmetler</a>
-      <a href="#nasil">Nasıl çalışır</a>
-      <a href="#bolgeler">Bölgeler</a>
+      <a href="#hizmetler">Hizmetlerimiz</a>
+      <a href="#hakkimizda">Hakkımızda</a>
+      <a href="#nasil">Nasıl Çalışır</a>
+      <a href="#sss">SSS</a>
       <a href="#iletisim">İletişim</a>
     </nav>
-    <a class="btn btn-call sm" href="tel:+905305630651" data-ev="tel">0530 563 06 51</a>
+    <a class="btn btn-green" href="tel:+905305630651" data-ev="tel">Hemen Ara</a>
   </div>
 </header>
 
 <main>
 <section class="hero">
+  <img class="hero-bg" src="img/foto/saha.webp" alt="" width="1920" height="1440" fetchpriority="high">
   <div class="wrap hero-in">
-    <div>
-      <p class="eyebrow"><span class="dot"></span> 7/24 açık · Bodrum geneli</p>
-      <h1>Hurdanız <em>değerinde</em> alınır.</h1>
-      <p class="lead">Bakır, kablo, alüminyum, krom, motor ve her türlü hurda. Arayın, fiyatı telefonda konuşalım, adresinizden gelip alalım.</p>
-      <div class="cta">
-        <a class="btn btn-call" href="tel:+905305630651" data-ev="tel">
-          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
-          Hemen Ara
-        </a>
-        <a class="btn btn-wa" href="https://wa.me/905305630651?text=Merhaba%2C%20hurda%20i%C3%A7in%20fiyat%20almak%20istiyorum." data-ev="whatsapp" rel="noopener">
-          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21l1.6-4.7A8.5 8.5 0 1 1 8 19.6L3 21z"/></svg>
-          WhatsApp'a fotoğraf at
-        </a>
-      </div>
-      <a class="rating" href="https://www.google.com/maps/search/?api=1&query=BODRUM+SEY%C4%B0T+HURDACILIK" rel="noopener">
-        <span class="stars" aria-hidden="true">★★★★★</span> Google'da <b>5,0</b> · 30 yorum
+    <p class="kicker">Bodrum ve çevresi · 7/24 hurda alımı</p>
+    <h1>Hurdanız <span>değerinde</span> alınır, kapınızdan teslim edilir.</h1>
+    <p class="lead">Bakır, kablo, alüminyum, krom, motor ve her türlü metal hurda. Fiyatı telefonda konuşur, adresinize gelip yerinde tartarız. Büyük parçalar için oksijen kesim, yıkım ve söküm.</p>
+    <div class="cta">
+      <a class="btn btn-green lg" href="tel:+905305630651" data-ev="tel">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+        0530 563 06 51
+      </a>
+      <a class="btn btn-white lg" href="https://wa.me/905305630651?text=Merhaba%2C%20hurda%20i%C3%A7in%20fiyat%20almak%20istiyorum." data-ev="whatsapp" rel="noopener">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21l1.6-4.7A8.5 8.5 0 1 1 8 19.6L3 21z"/></svg>
+        WhatsApp'tan Fiyat Al
       </a>
     </div>
-    <ul class="hero-chips" aria-label="Aldığımız malzemeler">
-      <li class="c-cu"><span>Bakır</span></li>
-      <li class="c-br"><span>Sarı</span></li>
-      <li class="c-al"><span>Alüminyum</span></li>
-      <li class="c-cr"><span>Krom</span></li>
-      <li class="c-ca"><span>Kablo</span></li>
-      <li class="c-fe"><span>Demir</span></li>
-      <li class="c-mo"><span>Motor</span></li>
-      <li class="c-ms"><span>Makine</span></li>
+    <ul class="trust">
+      <li><a href="https://www.google.com/maps/search/?api=1&query=BODRUM+SEY%C4%B0T+HURDACILIK" rel="noopener"><b class="stars" aria-hidden="true">★★★★★</b> Google'da 5,0 · 30 yorum</a></li>
+      <li>Adresinizden alım</li>
+      <li>Yerinde şeffaf tartım</li>
+      <li>Oksijen kesim ekibi</li>
     </ul>
   </div>
 </section>
 
 <section id="hizmetler" class="sec">
   <div class="wrap">
-    <h2>Neleri alıyoruz?</h2>
-    <p class="sub">Küçük miktar da olur, şantiye çıkışı da. Emin değilseniz fotoğrafını WhatsApp'tan atın, söyleyelim.</p>
-    <div class="grid">
-      <article class="card"><span class="sw c-cu"></span><h3>Bakır ve sarı</h3><p>Bakır boru, tel, levha; sarı (pirinç) musluk ve armatür hurdası.</p></article>
-      <article class="card"><span class="sw c-ca"></span><h3>Kablo</h3><p>Elektrik, enerji ve telefon kabloları. Soyulmuş ya da kılıflı.</p></article>
-      <article class="card"><span class="sw c-al"></span><h3>Alüminyum</h3><p>Doğrama, profil, jant, levha ve alüminyum döküm hurdası.</p></article>
-      <article class="card"><span class="sw c-cr"></span><h3>Krom</h3><p>Paslanmaz çelik ve krom hurdası: tezgah, boru, mutfak ekipmanı.</p></article>
-      <article class="card"><span class="sw c-mo"></span><h3>Motor ve yedek parça</h3><p>Çıkma motor, elektrik motoru, makine ve yedek parça hurdası.</p></article>
-      <article class="card"><span class="sw c-fe"></span><h3>Demir ve karışık hurda</h3><p>Demir, sac ve karışık metal. Evden, işyerinden, şantiyeden.</p></article>
-      <article class="card wide"><span class="sw c-fx"></span><h3>Oksijen kesim, yıkım ve söküm</h3><p>Taşınamayacak kadar büyük parçaları yerinde keser, sökeriz. Tank, iskele, çelik konstrüksiyon, makine.</p></article>
+    <div class="sec-head">
+      <p class="tag">Hizmetlerimiz</p>
+      <h2>Neleri alıyoruz?</h2>
+      <p>Evden, işyerinden, şantiyeden, tekneden çıkan her türlü metal hurdayı alıyoruz. Emin olmadığınız malzemenin fotoğrafını WhatsApp'tan gönderin, hemen dönelim.</p>
+    </div>
+    <div class="services">
+      <article class="svc">
+        <img src="img/foto/hurda.webp" alt="Karışık metal hurda yığını" width="900" height="506" loading="lazy">
+        <div><h3>Hurda Alım Satım</h3><p>Demir, sac, karışık metal ve her türlü hurdanızı değerinde alıyor, geri dönüşüme kazandırıyoruz.</p></div>
+      </article>
+      <article class="svc">
+        <img src="img/foto/bakir.webp" alt="Hurda bakır tel" width="900" height="675" loading="lazy">
+        <div><h3>Bakır ve Sarı Alımı</h3><p>Bakır boru, tel, levha; sarı (pirinç) musluk ve armatür hurdası. Ayrıştırılmış ya da karışık.</p></div>
+      </article>
+      <article class="svc">
+        <img src="img/foto/kablo.webp" alt="Hurda kablo yığını" width="900" height="675" loading="lazy">
+        <div><h3>Kablo Alımı</h3><p>Elektrik, enerji, telefon ve çelik halat kabloları. Soyulmuş ya da kılıflı fark etmez.</p></div>
+      </article>
+      <article class="svc">
+        <img src="img/foto/aluminyum.webp" alt="Konteynerde alüminyum hurda" width="900" height="735" loading="lazy">
+        <div><h3>Alüminyum Alımı</h3><p>Doğrama, profil, jant, levha ve döküm alüminyum hurdası; tadilat ve şantiye çıkışı.</p></div>
+      </article>
+      <article class="svc">
+        <img src="img/foto/krom.webp" alt="Preslenmiş paslanmaz hurda" width="900" height="675" loading="lazy">
+        <div><h3>Krom ve Paslanmaz</h3><p>Paslanmaz tezgah, boru, mutfak ve otel ekipmanı; krom hurdası güncel fiyattan alınır.</p></div>
+      </article>
+      <article class="svc">
+        <img src="img/foto/motor.webp" alt="Hurda motor ve makine parçaları" width="900" height="600" loading="lazy">
+        <div><h3>Motor ve Makine</h3><p>Çıkma motor, elektrik motoru, jeneratör, makine ve yedek parça hurdaları değerlendirilir.</p></div>
+      </article>
+      <article class="svc">
+        <img src="img/foto/oksijen.webp" alt="Oksijenle çelik kesimi" width="900" height="600" loading="lazy">
+        <div><h3>Oksijen Kesim, Yıkım, Söküm</h3><p>Tank, iskele, çelik konstrüksiyon ve büyük makineleri yerinde keser, söker, yükleriz.</p></div>
+      </article>
+      <article class="svc">
+        <img src="img/foto/kamyon.webp" alt="Hurda taşıma kamyonu" width="900" height="600" loading="lazy">
+        <div><h3>Adresinizden Alım</h3><p>Bodrum'un her yerinden aracımızla gelip hurdanızı yükler, sizi uğraştırmayız.</p></div>
+      </article>
     </div>
   </div>
 </section>
 
-<section id="nasil" class="sec dark">
+<section id="hakkimizda" class="sec soft">
+  <div class="wrap about">
+    <div class="about-img">
+      <img src="img/foto/hakkimizda.webp" alt="Hurda sahasında iş makinesi" width="900" height="506" loading="lazy">
+      <div class="badge"><b>7/24</b><span>ulaşılabilir</span></div>
+    </div>
+    <div>
+      <p class="tag">Hakkımızda</p>
+      <h2>Bodrum'un güvenilir hurdacısı</h2>
+      <p>Bodrum Seyit Hurdacılık olarak Bodrum ve çevresinde her türlü hurdanın alım satımını yapıyoruz. Amacımız hurdanızı gerçek değerinden almak, işi sizi yormadan bitirmek ve metali yeniden ekonomiye kazandırmak.</p>
+      <ul class="checks">
+        <li>Fiyatı telefonda açıkça söyleriz</li>
+        <li>Hurdayı gözünüzün önünde tartarız</li>
+        <li>Yükleme ve taşıma bizden</li>
+        <li>Büyük parçalar için kesim ve söküm</li>
+      </ul>
+      <a class="btn btn-green" href="tel:+905305630651" data-ev="tel">Fiyat almak için arayın</a>
+    </div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="wrap stats-in">
+    <div><b>5,0</b><span>Google puanı</span></div>
+    <div><b>30+</b><span>Google yorumu</span></div>
+    <div><b>7/24</b><span>Açık telefon</span></div>
+    <div><b>14</b><span>Hizmet bölgesi</span></div>
+  </div>
+</section>
+
+<section id="nasil" class="sec">
   <div class="wrap">
-    <h2>Nasıl çalışıyoruz?</h2>
+    <div class="sec-head center">
+      <p class="tag">Nasıl Çalışıyoruz</p>
+      <h2>Dört adımda hurdanız paraya dönüşür</h2>
+    </div>
     <ol class="steps">
-      <li><b>Arayın ya da yazın</b><span>Ne olduğunu, yaklaşık miktarını söyleyin. Fotoğraf atarsanız daha hızlı olur.</span></li>
-      <li><b>Fiyatı konuşalım</b><span>Malzemeye ve güncel piyasaya göre fiyatı telefonda söyleriz.</span></li>
-      <li><b>Adresinize gelelim</b><span>Anlaşınca gelip hurdayı yerinde tartar, yükleriz.</span></li>
-      <li><b>Ödemenizi alın</b><span>Tartım sonucuna göre ödemeniz yapılır.</span></li>
+      <li>
+        <span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
+        <h3>Bizi arayın</h3><p>Hurdanın ne olduğunu ve yaklaşık miktarını söyleyin ya da fotoğrafını gönderin.</p>
+      </li>
+      <li>
+        <span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span>
+        <h3>Fiyatı konuşalım</h3><p>Malzemeye ve güncel piyasaya göre size net fiyat verelim.</p>
+      </li>
+      <li>
+        <span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M1 3h15v13H1zM16 8h4l3 3v5h-7z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></span>
+        <h3>Adresinize gelelim</h3><p>Anlaşınca aracımızla gelir, hurdayı yerinde tartıp yükleriz.</p>
+      </li>
+      <li>
+        <span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 19H4.8a1.8 1.8 0 0 1-1.6-2.7L7.4 9M11 19h8.2a1.8 1.8 0 0 0 1.6-2.7l-1.2-2.1M14 16l-3 3 3 3M8.3 13.6 7.2 9.4 3 10.5M9.3 5.5l1.1-1.9a1.8 1.8 0 0 1 3.1 0l3.9 6.7M13.4 9.2l4.2 1.1 1.1-4.2"/></svg></span>
+        <h3>Geri dönüşüme</h3><p>Ödemeniz yapılır, hurda türüne göre ayrıştırılıp geri dönüşüme gönderilir.</p>
+      </li>
     </ol>
   </div>
 </section>
 
-<section id="bolgeler" class="sec">
-  <div class="wrap">
-    <h2>Bodrum'un her yerine geliyoruz</h2>
-    <ul class="areas">
-      <li>Bodrum Merkez</li><li>Konacık</li><li>Gümbet</li><li>Bitez</li><li>Ortakent</li><li>Turgutreis</li><li>Gümüşlük</li><li>Yalıkavak</li><li>Gündoğan</li><li>Gölköy</li><li>Türkbükü</li><li>Torba</li><li>Mumcular</li><li>Yaka</li>
-    </ul>
-  </div>
-</section>
-
-<section class="sec alt" id="sss">
-  <div class="wrap narrow">
-    <h2>Sık sorulanlar</h2>
-    <details><summary>Az miktarda hurda için de geliyor musunuz?</summary><p>Arayın, miktara ve yere göre söyleyelim. Çoğu zaman birkaç evin hurdasını aynı güzergahta topluyoruz.</p></details>
-    <details><summary>Fiyatı nasıl öğrenirim?</summary><p>Telefonla ya da WhatsApp'tan malzemeyi ve yaklaşık miktarı söyleyin. Hurda fiyatları piyasaya göre değiştiği için güncel fiyatı o gün söyleriz.</p></details>
-    <details><summary>Gece veya hafta sonu arayabilir miyim?</summary><p>Evet, telefonumuz 7/24 açık.</p></details>
-    <details><summary>Büyük parçaları nasıl alıyorsunuz?</summary><p>Taşınamayacak kadar büyük metal parçaları oksijenle yerinde kesip öyle yüklüyoruz. Yıkım ve söküm işi de yapıyoruz.</p></details>
-  </div>
-</section>
-
-<section id="iletisim" class="sec dark contact">
-  <div class="wrap contact-in">
+<section class="band">
+  <img src="img/foto/oksijen.webp" alt="" width="900" height="600" loading="lazy">
+  <div class="wrap band-in">
     <div>
-      <h2>Hurdanız mı var? Arayın.</h2>
-      <p class="big"><a href="tel:+905305630651" data-ev="tel">0530 563 06 51</a></p>
-      <p>7 gün 24 saat açık</p>
-      <address>Türkmen Mah. 2906 Sok. No:1<br>48400 Bodrum / Muğla</address>
-      <div class="cta">
-        <a class="btn btn-call" href="tel:+905305630651" data-ev="tel">Hemen Ara</a>
-        <a class="btn btn-wa" href="https://wa.me/905305630651" data-ev="whatsapp" rel="noopener">WhatsApp</a>
-        <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=BODRUM+SEY%C4%B0T+HURDACILIK" rel="noopener">Yol tarifi</a>
-      </div>
+      <h2>Hurdanız mı var? Hemen arayın, bugün gelelim.</h2>
+      <p>Gece, hafta sonu, bayram fark etmez. Telefonumuz 7/24 açık.</p>
     </div>
-    <img src="img/logo.webp" alt="Bodrum Seyit Hurdacılık logosu" width="320" height="276" loading="lazy">
+    <div class="cta">
+      <a class="btn btn-white lg" href="tel:+905305630651" data-ev="tel">0530 563 06 51</a>
+      <a class="btn btn-wa lg" href="https://wa.me/905305630651" data-ev="whatsapp" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section id="sss" class="sec">
+  <div class="wrap two">
+    <div>
+      <p class="tag">Hizmet Bölgelerimiz</p>
+      <h2>Bodrum'un her yerine geliyoruz</h2>
+      <p class="muted">Merkezden köylere, sitelerden şantiyelere kadar Bodrum yarımadasının tamamında adresten hurda alımı yapıyoruz.</p>
+      <ul class="areas">
+        <li>Bodrum Merkez</li><li>Konacık</li><li>Gümbet</li><li>Bitez</li><li>Ortakent</li><li>Turgutreis</li><li>Gümüşlük</li><li>Yalıkavak</li><li>Gündoğan</li><li>Gölköy</li><li>Türkbükü</li><li>Torba</li><li>Mumcular</li><li>Yaka</li>
+      </ul>
+    </div>
+    <div>
+      <p class="tag">Sık Sorulanlar</p>
+      <h2>Merak edilenler</h2>
+      <details><summary>Az miktarda hurda için de geliyor musunuz?</summary><p>Arayın, miktara ve yere göre söyleyelim. Çoğu zaman aynı güzergâhtaki birkaç adresin hurdasını birlikte topluyoruz.</p></details>
+      <details><summary>Fiyatı nasıl öğrenirim?</summary><p>Telefonla ya da WhatsApp'tan malzemeyi ve yaklaşık miktarı söyleyin. Hurda fiyatları piyasaya göre değiştiği için güncel fiyatı o gün söyleriz.</p></details>
+      <details><summary>Gece veya hafta sonu arayabilir miyim?</summary><p>Evet, telefonumuz 7 gün 24 saat açık.</p></details>
+      <details><summary>Büyük parçaları nasıl alıyorsunuz?</summary><p>Taşınamayacak kadar büyük metal parçaları oksijenle yerinde kesip öyle yüklüyoruz. Yıkım ve söküm işi de yapıyoruz.</p></details>
+      <details><summary>Tartım nasıl yapılıyor?</summary><p>Hurda, yerinde sizin gözünüzün önünde tartılır ve ödeme tartım sonucuna göre yapılır.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="iletisim" class="sec soft">
+  <div class="wrap contact">
+    <div>
+      <p class="tag">İletişim</p>
+      <h2>Bize ulaşın</h2>
+      <ul class="cinfo">
+        <li><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span><div><small>Telefon · 7/24</small><a href="tel:+905305630651" data-ev="tel">0530 563 06 51</a></div></li>
+        <li><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21l1.6-4.7A8.5 8.5 0 1 1 8 19.6L3 21z"/></svg></span><div><small>WhatsApp</small><a href="https://wa.me/905305630651" data-ev="whatsapp" rel="noopener">Fotoğraf gönderin, fiyat verelim</a></div></li>
+        <li><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><div><small>Adres</small><address>Türkmen Mah. 2906 Sok. No:1<br>48400 Bodrum / Muğla</address></div></li>
+      </ul>
+      <a class="btn btn-green" href="https://www.google.com/maps/dir/?api=1&destination=37.0715124,27.3288036" rel="noopener">Yol tarifi al</a>
+    </div>
+    <iframe class="map" title="Bodrum Seyit Hurdacılık konumu" src="https://www.google.com/maps?q=37.0715124,27.3288036&z=15&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
   </div>
 </section>
 </main>
 
 <footer class="foot">
   <div class="wrap foot-in">
-    <span>© 2026 Bodrum Seyit Hurdacılık</span>
-    <a href="kvkk.html">KVKK Aydınlatma Metni</a>
+    <div>
+      <a href="#" class="brand light"><img src="img/logo-t.webp" alt="" width="56" height="56" loading="lazy"><span><b>Bodrum Seyit</b>Hurdacılık</span></a>
+      <p>Bodrum ve çevresinde bakır, kablo, alüminyum, krom ve her türlü hurda alımı. Adresinizden alım, oksijen kesim, yıkım ve söküm.</p>
+    </div>
+    <div>
+      <h3>Hizmetler</h3>
+      <ul><li>Hurda Alım Satım</li><li>Bakır ve Sarı Alımı</li><li>Kablo Alımı</li><li>Alüminyum Alımı</li><li>Krom ve Paslanmaz</li><li>Oksijen Kesim</li></ul>
+    </div>
+    <div>
+      <h3>İletişim</h3>
+      <ul><li><a href="tel:+905305630651" data-ev="tel">0530 563 06 51</a></li><li>7 gün 24 saat açık</li><li>Türkmen Mah. 2906 Sok. No:1<br>48400 Bodrum / Muğla</li></ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 Bodrum Seyit Hurdacılık. Tüm hakları saklıdır.</span>
+    <span><a href="kvkk.html">KVKK Aydınlatma Metni</a> · <a href="foto-kaynaklari.html">Fotoğraf kaynakları</a></span>
   </div>
 </footer>
 
-<div class="mbar" role="navigation" aria-label="Hızlı iletişim">
-  <a href="tel:+905305630651" data-ev="tel">Ara</a>
+<div class="float" aria-label="Hızlı iletişim">
+  <a class="f-wa" href="https://wa.me/905305630651" data-ev="whatsapp" rel="noopener" aria-label="WhatsApp ile yazın"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21l1.6-4.7A8.5 8.5 0 1 1 8 19.6L3 21z"/></svg></a>
+  <a class="f-tel" href="tel:+905305630651" data-ev="tel" aria-label="Telefonla arayın"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></a>
+</div>
+
+<div class="mbar">
+  <a href="tel:+905305630651" data-ev="tel">Hemen Ara</a>
   <a href="https://wa.me/905305630651" data-ev="whatsapp" rel="noopener">WhatsApp</a>
 </div>
 
