@@ -6,8 +6,8 @@
 /* waive photo-treatment: the owner asked for colour photographs, so the theme duotone is dropped */
 /* waive 55b: nowrap display lines lead at --lh-tight */
 /* waive motion-count: the user asked for a fluid page; index photos also wipe in once on entry, transform and clip only, off under reduced motion */
-@import url("./tokens.css?v=4");
-@import url("./base.css?v=4");
+@import url("./tokens.css?v=5");
+@import url("./base.css?v=5");
 
 :root { --nav-h: 72px; }
 body { color: var(--color-ink-2); }
@@ -32,7 +32,9 @@ h1, h2, h3 { font-weight: 400; text-transform: uppercase; line-height: 1.02; col
 .nav-in > * { pointer-events: auto; }
 .nav-in { background: color-mix(in oklab, var(--color-paper) 88%, transparent); backdrop-filter: blur(10px); border: var(--rule-hair) solid var(--color-rule); border-bottom: var(--rule-bar) solid var(--color-ink); max-width: calc(var(--container) - 2 * var(--gutter)); width: calc(100% - 2 * var(--gutter)); padding: var(--space-xs) var(--space-xs) var(--space-xs) var(--space-md); pointer-events: auto; }
 .mark { display: flex; align-items: center; gap: var(--space-sm); text-decoration: none; font-family: var(--font-display); text-transform: uppercase; font-size: var(--text-xl); color: var(--color-ink); line-height: 1; }
-.mark img { width: 44px; height: auto; }
+.mark img { width: 56px; height: 56px; border-radius: 50%; margin-block: calc(-1 * var(--space-md)); box-shadow: 0 0 0 3px var(--color-paper); }
+
+.mark:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 4px; }
 .nav nav { display: flex; gap: var(--space-lg); margin-left: auto; }
 .nav nav a { text-decoration: none; color: var(--color-ink-2); padding-block: var(--space-xs); border-bottom: var(--rule-hair) solid transparent; transition: color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out); }
 .nav nav a:hover { color: var(--color-ink); border-color: var(--color-accent-text); }
@@ -121,7 +123,9 @@ details p { padding-bottom: var(--space-lg); font-size: var(--text-lg); }
 
 /* footer: mast */
 .foot { padding-block: var(--space-3xl) var(--space-xl); }
-.foot-mast { font-family: var(--font-display); text-transform: uppercase; color: var(--color-ink); font-size: clamp(2.5rem, 8.4vw, 9rem); line-height: 0.95; border-bottom: var(--rule-bar) solid var(--color-ink); padding-bottom: var(--space-lg); max-width: none; }
+.foot-top { display: flex; align-items: flex-end; gap: var(--space-lg); border-bottom: var(--rule-bar) solid var(--color-ink); padding-bottom: var(--space-lg); }
+.foot-top img { width: clamp(72px, 9vw, 120px); height: auto; border-radius: 50%; flex: none; }
+.foot-mast { font-family: var(--font-display); text-transform: uppercase; color: var(--color-ink); font-size: clamp(2.25rem, 6.6vw, 7.5rem); line-height: 0.95; max-width: none; min-width: 0; }
 .foot-row { display: flex; flex-wrap: wrap; gap: var(--space-sm) var(--space-xl); margin-top: var(--space-lg); font-size: var(--text-sm); color: var(--color-muted); }
 .foot-row a { color: var(--color-ink-2); }
 .foot-row a:hover { color: var(--color-accent-text); }
@@ -129,7 +133,7 @@ details p { padding-bottom: var(--space-lg); font-size: var(--text-lg); }
 .mbar { display: none; }
 
 /* subpages */
-.sub-head { padding-block: var(--space-md); border-bottom: var(--rule-bar) solid var(--color-ink); }
+.sub-head { padding-block: var(--space-lg); border-bottom: var(--rule-bar) solid var(--color-ink); }
 .doc { max-width: 52rem; }
 .doc h1 { font-size: var(--text-section); margin-bottom: var(--space-xl); }
 .doc h2 { font-size: var(--text-xl); margin: var(--space-xl) 0 var(--space-sm); }
