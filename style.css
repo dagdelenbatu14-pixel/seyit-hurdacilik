@@ -1,12 +1,13 @@
 /* Hallmark · shape: Catalogue (draw swapped Letter: transactional page) · genre: editorial · theme: Manifesto (deal 2/3, seed bodrum-local-scrap-metal-f410·01b36204·2026-12-14·r0) · job: hire · draw: 9a6f03
- * hero: Poster · nav: floating bar · footer: mast · imagery: photographs (Wikimedia Commons, duotone) · signature: poster-size "HURDANIZ DEĞERİNDE ALINIR." over the yard, the phone number set as the close
+ * hero: Poster · nav: floating bar · footer: mast · imagery: photographs (Wikimedia Commons, full colour by request) · signature: poster-size "HURDANIZ DEĞERİNDE ALINIR." over the yard, the phone number set as the close
  * axes: dark/display-condensed/warm · posture: committed · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H4 E4 S4 R3 V4 · weakest: R, accent re-anchored to the logo's green instead of the theme's red (brand material) */
 /* waive 38iii: one accent word in the hero head, the theme's signature, once on the page */
+/* waive photo-treatment: the owner asked for colour photographs, so the theme duotone is dropped */
 /* waive 55b: nowrap display lines lead at --lh-tight */
 /* waive motion-count: the user asked for a fluid page; index photos also wipe in once on entry, transform and clip only, off under reduced motion */
-@import url("./tokens.css");
-@import url("./base.css");
+@import url("./tokens.css?v=4");
+@import url("./base.css?v=4");
 
 :root { --nav-h: 72px; }
 body { color: var(--color-ink-2); }
