@@ -54,6 +54,7 @@ h1 em{font-style:normal;color:#e58a4f}
 .hero-chips{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .hero-chips li{height:76px;border-radius:var(--r);display:flex;align-items:flex-end;padding:12px 14px;font:600 16px var(--f-head);color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.45);box-shadow:inset 0 1px 0 rgba(255,255,255,.25)}
 .hero-chips li:nth-child(odd){transform:translateY(14px)}
+.hero-chips span{background:rgba(17,22,19,.85);color:#fff;padding:3px 9px;border-radius:6px;text-shadow:none}
 
 /* metal swatches */
 .c-cu{background:linear-gradient(135deg,#e08a52,#9c4517 60%,#d27a42)}
