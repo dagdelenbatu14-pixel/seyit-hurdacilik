@@ -18,4 +18,5 @@
   --font-outlier: var(--font-body);
   --radius-card: 0; --radius-pill: 0; --rule-hair: 1px; --rule-bar: 4px; --shadow-card: none;
   --tracking-display: 0.004em; --display-weight: 400; --lh-tight: 0.9; --text-display: clamp(4.5rem, 12vw, 13rem);
+  --color-fis: oklch(94.5% 0.018 85); --color-fis-ink: oklch(22% 0.015 60); --color-fis-muted: oklch(45% 0.02 65); --color-fis-rule: oklch(80% 0.025 80);
 }
