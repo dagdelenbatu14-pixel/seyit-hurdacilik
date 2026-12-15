@@ -205,9 +205,15 @@ details p { padding-bottom: var(--space-lg); font-size: var(--text-lg); }
   .mark span { font-size: var(--text-lg); }
   .hero .actions .btn--secondary { display: none; }
   .actions .btn { flex: 1 1 100%; }
-  .harita-ic { width: 165%; }
-  .pin span { display: none; }
-  .saha span { right: auto; left: 50%; bottom: 24px; transform: translateX(-50%); }
+  /* harita: ekranın iki kenarına yaslanır, yarımada ekrana sığar; doğudaki Mumcular kenarda etiket olur */
+  .harita { margin-inline: calc(-1 * var(--gutter)); }
+  .harita-ic { width: 172%; }
+  .pin span, .saha span { font-size: 0.75rem; }
+  .pin--r span { left: 20px; } .pin--l span { right: 20px; } .pin--b span { top: 30px; }
+  .pin[data-yer="Torba"] span { left: 50%; top: -4px; transform: translate(-50%, -50%); }
+  .pin[data-yer="Mumcular"] { left: auto !important; right: 44%; top: 27% !important; width: auto; height: 32px; margin: 0; padding: 0 var(--space-xs); background: var(--color-paper); border: var(--rule-hair) solid var(--color-muted); }
+  .pin[data-yer="Mumcular"]::before { display: none; }
+  .pin[data-yer="Mumcular"] span { position: static; transform: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   .reveal, .js .fis { animation: none; }
