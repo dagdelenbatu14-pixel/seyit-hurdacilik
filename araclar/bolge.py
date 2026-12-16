@@ -3,7 +3,7 @@ Fiş, harita, alt bilgi index.html'den okunur; index değişince yeniden çalı�
 import json, pathlib, re
 
 KOK = pathlib.Path(__file__).resolve().parent.parent
-ADRES = 'https://dagdelenbatu14-pixel.github.io/seyit-hurdacilik/'  # alan adı alınınca değiştir
+ADRES = 'https://bodrumhurdaciseyit.com/'
 X = (KOK / 'index.html').read_text()
 
 # km ve dakika: OpenStreetMap yol verisi, işletmenin haritadaki konumundan, trafiksiz
