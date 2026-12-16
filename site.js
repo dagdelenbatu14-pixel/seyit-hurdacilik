@@ -1,5 +1,6 @@
-// Google etiketi ID'si gelince doldur: G-... (Analytics) ve/veya AW-... (Ads)
-const GTAG_ID = '';
+// Google Ads etiketi ve dönüşüm etiketleri (telefona / WhatsApp'a dokunma)
+const GTAG_ID = 'AW-18476036541';
+const DONUSUM = { tel: 'MLg6CN-Tz80dEL3jh-pE', whatsapp: 'CjrfCJWK1s0dEL3jh-pE' };
 window.dataLayer = window.dataLayer || [];
 function gtag(){ dataLayer.push(arguments); }
 if (GTAG_ID) {
@@ -8,9 +9,10 @@ if (GTAG_ID) {
   document.head.appendChild(s);
   gtag('js', new Date()); gtag('config', GTAG_ID);
 }
+const donusum = tur => gtag('event', 'conversion', { send_to: GTAG_ID + '/' + DONUSUM[tur] });
 document.addEventListener('click', e => {
   const a = e.target.closest('[data-ev]');
-  if (a) gtag('event', a.dataset.ev === 'tel' ? 'telefon_tikla' : 'whatsapp_tikla');
+  if (a) donusum(a.dataset.ev);
 });
 
 const $ = (q, r = document) => r.querySelector(q), $$ = (q, r = document) => [...r.querySelectorAll(q)];
@@ -37,7 +39,7 @@ fis.addEventListener('submit', e => {
   e.preventDefault();
   const { mal, mik, yer: y } = secim();
   const t = ['Merhaba, hurda için fiyat almak istiyorum.', mal.length && 'Malzeme: ' + mal.join(', '), mik && 'Miktar: ' + mik, y && 'Yer: ' + y].filter(Boolean).join('\n');
-  gtag('event', 'whatsapp_tikla', { kaynak: 'fis' });
+  donusum('whatsapp');
   window.open('https://wa.me/905305630651?text=' + encodeURIComponent(t), '_blank', 'noopener');
 });
 document.addEventListener('click', e => {

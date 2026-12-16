@@ -175,7 +175,7 @@ def sayfa(b):
 </main>
 {alt}
 {mbar}
-<script src="site.js?v=1"></script>
+<script src="site.js?v=2"></script>
 </body>
 </html>
 '''
